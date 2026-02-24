@@ -18,7 +18,7 @@
 
 # image Paste
 ![alt text](image.png)
-
+cd
 # Html Image  tag 
 <img src ="ima.jpg" alt="image" width="150">
 
